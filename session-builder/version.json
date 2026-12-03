@@ -1,7 +1,7 @@
 {
  "version": "2.1.9",
- "date": "2026-12-01T04:52:13Z",
- "mac": "https://github.com/resonateavl/resonate-downloads/releases/download/session-builder-v2.1.6/SessionBuilder-2.1.6-mac.dmg",
- "macIntel": "https://github.com/resonateavl/resonate-downloads/releases/download/session-builder-v2.1.6/SessionBuilder-2.1.6-mac-intel.dmg",
+ "date": "2026-12-03T15:17:47Z",
+ "mac": "https://github.com/resonateavl/resonate-downloads/raw/main/session-builder/SessionBuilder-mac.dmg",
+ "macIntel": "https://github.com/resonateavl/resonate-downloads/raw/main/session-builder/SessionBuilder-mac-intel.dmg",
  "page": "https://resonateavl.com/setup.html#sessionbuilder"
 }
