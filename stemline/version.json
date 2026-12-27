@@ -1,0 +1,8 @@
+{
+ "version": "1.0.0",
+ "date": "2026-12-27T23:26:07Z",
+ "mac": "https://github.com/resonateavl/resonate-downloads/raw/main/stemline/Stemline-mac.dmg",
+ "macIntel": "https://github.com/resonateavl/resonate-downloads/raw/main/stemline/Stemline-mac-intel.dmg",
+ "win": "https://github.com/resonateavl/resonate-downloads/raw/main/stemline/Stemline-Setup.exe",
+ "page": "https://resonate-stagescreen.netlify.app/setup/#stemline"
+}
