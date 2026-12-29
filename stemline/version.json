@@ -1,15 +1,20 @@
 {
-  "version": "1.9.0",
+  "version": "1.9.1",
   "date": "2026-12-29",
   "mac": "https://github.com/resonateavl/resonate-downloads/raw/main/stemline/Stemline-mac.dmg",
   "macIntel": "https://github.com/resonateavl/resonate-downloads/raw/main/stemline/Stemline-mac-intel.dmg",
   "win": "https://github.com/resonateavl/resonate-downloads/raw/main/stemline/Stemline-Setup.exe",
   "page": "https://resonate-stagescreen.netlify.app/setup/#stemline",
   "live": {
-    "version": "1.9.0",
+    "version": "1.9.1",
     "shell": 1,
-    "sha256": "dc7f1224f7187e496b9170c60f57f115bfd7eb267509ada403d06bbaa424e582",
-    "size": 182913,
+    "sha256": "a9ebb9b2497afdac48cb33a099f7cfee612537f1b4b97756b761412e63aed2db",
+    "size": 184723,
     "url": "https://raw.githubusercontent.com/resonateavl/resonate-downloads/main/stemline/stemline-live.json.gz"
+  },
+  "sizes": {
+    "mac": 77442854,
+    "macIntel": 88177799,
+    "win": 94499213
   }
 }
